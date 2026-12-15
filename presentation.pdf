@@ -1,0 +1,76 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 469 >>
+stream
+BT /F1 20 Tf 56 760 Td (Dark Factory: Exposure) Tj /F1 13 Tf 0 -34 Td (A three-seat software factory in BAND) Tj 0 -22 Td (Partial entry: stages 1 and 2 of 4, honestly labelled) Tj 0 -22 Td () Tj 0 -22 Td (Team: Sanbi \(solo operator\)) Tj 0 -22 Td (Seats: Arsitek \(lead\), Pembangun \(implementer\), Peninjau \(reviewer\)) Tj 0 -22 Td (Harness: Gemini CLI. Model: gemini-3.5-flash-lite) Tj 0 -22 Td (Provider: Google Gemini API free tier. Spend: 0 USD) Tj 0 -22 Td ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 639 >>
+stream
+BT /F1 20 Tf 56 760 Td (The factory) Tj /F1 13 Tf 0 -34 Td (Arsitek splits work, writes the contract, never writes feature code.) Tj 0 -22 Td (Pembangun implements against the contract with running evidence.) Tj 0 -22 Td (Peninjau verifies independently and attacks the result like a judge.) Tj 0 -22 Td (Handoffs carry the full task and spec, addressed by @handle.) Tj 0 -22 Td (The implementer posts the committed revision; the reviewer checks it) Tj 0 -22 Td (before the coordinator may call a stage complete.) Tj 0 -22 Td (Mandates are generic: they describe how each seat works,) Tj 0 -22 Td (nothing about this track.) Tj 0 -22 Td ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 695 >>
+stream
+BT /F1 20 Tf 56 760 Td (What it built) Tj /F1 13 Tf 0 -34 Td (Stage 1: deployments, releases, advisories, scans, exposures) Tj 0 -22 Td (with fix-by days, daily patch plan. Complete, reviewer verified,) Tj 0 -22 Td (commit e3e3090, 2026-12-15 15:34 WIB.) Tj 0 -22 Td (Stage 2: four package ecosystems, slot-sharing upgrades,) Tj 0 -22 Td (operations dashboard. Complete, reviewer verified,) Tj 0 -22 Td (commit 143aadaf, 2026-12-15 16:40 WIB.) Tj 0 -22 Td (Stage 3 was dispatched; the run died with our infrastructure.) Tj 0 -22 Td () Tj 0 -22 Td (Known defect: stage 1 landed in the previous run's repository.) Tj 0 -22 Td (Packaging copies both stages unchanged; no hand edits.) Tj 0 -22 Td ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 671 >>
+stream
+BT /F1 20 Tf 56 760 Td (The wall we hit, and the fix that worked) Tj /F1 13 Tf 0 -34 Td (Free tier allows 250k input tokens/minute; one seat's loop) Tj 0 -22 Td (resends about 50k context per step and breaks it in a minute.) Tj 0 -22 Td (Flash died on a 20-request daily quota in about 9 minutes.) Tj 0 -22 Td (Fix: a local pacing proxy, token bucket 190k/minute per key,) Tj 0 -22 Td (internal 429/503 retry, three keys in separate projects.) Tj 0 -22 Td (After pacing: full delegation, stages completing in about an hour.) Tj 0 -22 Td (Estimated 322 requests and 22.7M input tokens in the run window.) Tj 0 -22 Td (Estimate from proxy logs, not billing.) Tj 0 -22 Td ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 593 >>
+stream
+BT /F1 20 Tf 56 760 Td (Why it stops at stage 2) Tj /F1 13 Tf 0 -34 Td (The VM's effective memory was far below nominal; it rebooted) Tj 0 -22 Td (repeatedly on 2026-12-15 and the BAND stack died with it.) Tj 0 -22 Td (A seat turn killed that way never resumes after restart.) Tj 0 -22 Td (Eight runs were attempted; stage 3 never survived the stack.) Tj 0 -22 Td (The factory proved it can build and verify; the machine could) Tj 0 -22 Td (not stay alive long enough. Give it memory headroom and the) Tj 0 -22 Td (same mandates should carry further. That is the honest result.) Tj 0 -22 Td ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000211 00000 n 
+0000000337 00000 n 
+0000000857 00000 n 
+0000000983 00000 n 
+0000001673 00000 n 
+0000001799 00000 n 
+0000002545 00000 n 
+0000002673 00000 n 
+0000003396 00000 n 
+0000003524 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+4169
+%%EOF
